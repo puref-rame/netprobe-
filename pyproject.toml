@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netprobe"
+version = "0.1.0"
+description = "Network & HTTPS reachability scanner"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+netprobe = "netprobe.cli.__main__:main"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = ["--verbose", "--cov=netprobe", "--cov-report=term-missing"]

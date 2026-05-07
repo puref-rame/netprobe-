@@ -1,0 +1,84 @@
+# =============================================================================
+# NetProbe — .gitignore v1.0 (Termux/Python/asyncio)
+# =============================================================================
+
+# 🗑️ Python-кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 🧪 Тесты и покрытие
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# 📦 Виртуальные окружения (критично для Termux!)
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# 🛠 Сборка и дистрибуция
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+*.tar.gz
+MANIFEST
+pip-wheel-metadata/
+
+# 📊 Результаты сканов и логи (чувствительные данные)
+*.json
+!pyproject.toml
+!requirements.txt
+*.log
+debug.log
+http_debug.log
+demo_report.json
+progress_demo.json
+dpi_*.json
+results.json
+http_banners.json
+async_results.json
+dns_scan.json
+
+# 📱 Termux/OS/редакторы
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.project
+.settings/
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# 🗄 Временные файлы
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# 🔐 Секреты и конфиги (НИКОГДА не коммитьте!)
+*.key
+*.pem
+*.crt
+*.p12
+.env
+.env.local
+*.secret
+config.local.py
+trusted.txt
+dpi_list.txt
+targets.txt
